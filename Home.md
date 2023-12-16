@@ -80,7 +80,8 @@ Ao clicar no botão de "+" em Agent job, pesquise por "terraform" e instale a op
 
 No meu caso, essa extensão já está instalada e com os passos já configurados, aparecendo as opções de (install, init, plan e apply).
 
-Após instalar a extensão do terraform, retorne a edição do Pipeline e faça uma nova pesquisa "terraform" e add a extensão "Terraform tool installer"
+Após instalar a extensão do terraform, retorne a edição do Pipeline e faça uma nova pesquisa "terraform" e add a extensão "Terraform tool installer".
+
 ![image](https://github.com/Guimaraes-BR/Azure-Devops-Terraform---Azure/assets/54118947/cc82c1ae-2331-4911-911d-d26e5c06755a)
 
 Após instalar a extensão "Terraform tool installer", faça uma nova pesquisa "terraform" e add a extensão "Terraform"
